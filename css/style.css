@@ -624,5 +624,4 @@ footer{border-top:1px solid var(--line);padding:30px 0 36px;background:var(--bg2
   .fab svg{width:22px;height:22px}
 }
 /* mobile-peek-fix */
-@media (max-width: 768px) { #pricing .grid, .pricing-grid, .price-grid { display: flex !important; overflow-x: auto !important; scroll-snap-type: x mandatory !important; gap: 12px !important; padding-right: 18% !important; } #pricing .card, .price-card, .pricing-card { flex: 0 0 80% !important; max-width: 80% !important; scroll-snap-align: start !important; padding: 16px 14px !important; } }
-
+@media (max-width: 768px) { #pricing .grid, .pricing-grid, .price-grid { display: flex !important; overflow-x: auto !important; scroll-snap-type: x mandatory !important; gap: 10px !important; padding-right: 8% !important; } #pricing .card, .price-card, .pricing-card { flex: 0 0 90% !important; max-width: 90% !important; scroll-snap-align: start !important; padding: 12px 14px !important; } #pricing .card h2, #pricing .card h3, .price-card h2, .price-card h3 { margin: 4px 0 !important; font-size: 1.25rem !important; } #pricing .card li, .price-card li, .pricing-card li { padding: 4px 0 !important; font-size: 0.85rem !important; line-height: 1.25 !important; } #pricing .card .btn, .price-card .btn, .pricing-card .btn { margin-top: 8px !important; padding: 8px 12px !important; } }
